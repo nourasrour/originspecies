@@ -1,1 +1,2 @@
 On the Origin of Species
+every change you make you have to manually save. remember first add the file to git then commit the change with some notes as to what you have changed 
